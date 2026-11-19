@@ -1,0 +1,8 @@
+# Pliki generowane lokalnie: nie powinny trafiać do repozytorium Git.
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.DS_Store
