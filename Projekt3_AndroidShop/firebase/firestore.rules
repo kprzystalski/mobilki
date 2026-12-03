@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/favorites/{productId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      allow read, delete: if isOwner();
+      allow create, update: if isOwner()
+        && request.resource.data.keys().hasAll(['name', 'description', 'priceGrosze'])
+        && request.resource.data.keys().hasOnly(['name', 'description', 'priceGrosze'])
+        && request.resource.data.name is string
+        && request.resource.data.description is string
+        && request.resource.data.priceGrosze is int
+        && request.resource.data.priceGrosze >= 0;
+    }
+  }
+}
