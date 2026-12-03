@@ -121,7 +121,7 @@ Przepływ Firebase: `Button → ShopViewModel → FavoritesRepository → Fireba
 - Uruchom ponownie aplikację: zapisane ulubione powinny być widoczne po połączeniu z bazą.
 - Wyłącz Internet, pozostawiając w miarę możliwości lokalną sieć: sprawdź komunikaty. Firestore może zakolejkować zapis offline nawet po timeout; po odzyskaniu połączenia odśwież stan.
 
-## 7. Zadania dla studentów
+## 7. Zadania
 
 1. Dodaj dwa produkty do backendu i sprawdź, czy aplikacja je pobiera. Zmień oczekiwaną liczbę w teście.
 2. Dodaj `OutlinedTextField` i filtruj katalog po nazwie. Nie zmieniaj backendu.
