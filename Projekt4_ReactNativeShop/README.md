@@ -414,9 +414,7 @@ konfiguracja i scenariusze manualne opisane poniżej.
 
 ## 8. Zadania
 
-Pięć ćwiczeń z pierwotnego projektu zostało przeniesionych do ZADANIA.md
-i dostosowanych do JavaScript, React Native, Expo Router oraz Firebase JS SDK.
-Nie zawierają gotowych rozwiązań.
+Pięć ćwiczeń do wykonania znajdują się w ZADANIA.md
 
 ## 9. Typowe problemy
 
