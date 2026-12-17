@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "React Native Shop",
+    "slug": "react-native-shop",
+    "version": "1.0.0",
+    "scheme": "rnshop",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios"],
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "pl.edu.reactnativeshop" },
+    "android": { "package": "pl.edu.reactnativeshop" }
+  }
+}
